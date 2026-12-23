@@ -1,0 +1,41 @@
+{
+  "Илья": {
+    "class": "Pokemon",
+    "pokemon_number": 655,
+    "level": 1,
+    "exp": 25,
+    "hunger": 85,
+    "hp": 76,
+    "power": 21,
+    "achievements": [],
+    "rarity": "common",
+    "last_feed_ts": 1796809866.558068,
+    "feed_interval_sec": 60
+  },
+  "Маша": {
+    "class": "Wizard",
+    "pokemon_number": 200,
+    "level": 1,
+    "exp": 0,
+    "hunger": 100,
+    "hp": 79,
+    "power": 17,
+    "achievements": [],
+    "rarity": "common",
+    "last_feed_ts": 1797437158.249217,
+    "feed_interval_sec": 60
+  },
+  "Петя": {
+    "class": "Fighter",
+    "pokemon_number": 427,
+    "level": 1,
+    "exp": 0,
+    "hunger": 80,
+    "hp": 92,
+    "power": 20,
+    "achievements": [],
+    "rarity": "common",
+    "last_feed_ts": 1797437160.595904,
+    "feed_interval_sec": 30
+  }
+}
